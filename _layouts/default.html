@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+    <meta name="description" content="{{ page.summary | default: site.description | strip_html | normalize_whitespace }}">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="site-logo" href="{{ '/' | relative_url }}">
+          <span class="site-logo__tag">EST. 2026</span>
+          <span class="site-logo__title">German Rap Podcast</span>
+          <span class="site-logo__sub">English-language deep dives into Deutschrap history</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="{{ '/' | relative_url }}#timeline">Timeline</a>
+          <a href="{{ '/' | relative_url }}#episodes">Show notes</a>
+        </nav>
+      </header>
+
+      <main class="site-main">
+        {{ content }}
+      </main>
+    </div>
+  </body>
+</html>

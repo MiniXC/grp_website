@@ -1,0 +1,69 @@
+---
+layout: default
+title: Home
+---
+{% assign episodes = site.episodes | sort: 'episode_number' %}
+<section class="hero panel hero-panel">
+  <div class="hero-copy">
+    <h1>German rap history,<br> in English.</h1>
+    <p>
+      GerRapPod, the English-language podcast about Deutschrap.
+    </p>
+    <div class="hero-actions">
+      <a class="button" href="#episodes">Browse episodes</a>
+      <a class="button button--ghost" href="#timeline">View timeline</a>
+    </div>
+  </div>
+
+  <aside class="hero-console" aria-label="Listen links">
+    <div class="hero-console__screen">
+      <p>NOW PLAYING</p>
+      <strong>German Rap Podcast</strong>
+      <div class="hero-console__links">
+        <a class="button" href="https://open.spotify.com/show/6PUtgr3ubQoGCcF7UoBSR3" target="_blank" rel="noreferrer">Spotify</a>
+        <a class="button button--ghost" href="https://podcasts.apple.com/us/podcast/germanrappodcast/id1894990727" target="_blank" rel="noreferrer">Apple Podcasts</a>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<section id="timeline" class="panel">
+  <div class="section-heading">
+    <p class="eyebrow">Timeline</p>
+    <h2>Which era of German rap does each episode cover?</h2>
+  </div>
+
+  <ol class="timeline">
+    {% for episode in episodes %}
+      <li class="timeline__item">
+        <div class="timeline__track"></div>
+        <div class="timeline__card">
+          <p class="timeline__episode">Episode {{ episode.episode_number }}</p>
+          <h3><a href="{{ episode.url | relative_url }}">{{ episode.title }}</a></h3>
+          <p class="timeline__era">{{ episode.period_label }}</p>
+          <p>{{ episode.summary }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section id="episodes" class="panel">
+  <div class="section-heading">
+    <p class="eyebrow">Show notes</p>
+    <h2>Episode archive</h2>
+    <p>Every episode page is generated from a single Markdown file, so adding new notes stays simple.</p>
+  </div>
+
+  <div class="episode-grid">
+    {% for episode in episodes %}
+      <article class="episode-card">
+        <p class="episode-card__number">Episode {{ episode.episode_number }}</p>
+        <h3><a href="{{ episode.url | relative_url }}">{{ episode.title }}</a></h3>
+        <p class="episode-card__era">{{ episode.period_label }}</p>
+        <p>{{ episode.summary }}</p>
+        <p><a class="button button--small" href="{{ episode.url | relative_url }}">Read show notes</a></p>
+      </article>
+    {% endfor %}
+  </div>
+</section>

@@ -1,0 +1,18 @@
+title: German Rap Podcast
+description: An English-language podcast about the history, weirdness, and legends of German rap.
+url: ""
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+
+collections:
+  episodes:
+    output: true
+    permalink: /episodes/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: episodes
+    values:
+      layout: episode

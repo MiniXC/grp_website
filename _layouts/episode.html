@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<article class="episode-page panel">
+  <p class="eyebrow">Episode {{ page.episode_number }}</p>
+  <header class="episode-page__header">
+    <div>
+      <h1>{{ page.title }}</h1>
+      <p class="episode-page__summary">{{ page.summary }}</p>
+    </div>
+    <dl class="episode-meta">
+      <div>
+        <dt>Era covered</dt>
+        <dd>{{ page.period_label }}</dd>
+      </div>
+    </dl>
+  </header>
+
+  <div class="episode-content prose">
+    {{ content }}
+  </div>
+
+  <p class="episode-back">
+    <a class="button button--small" href="{{ '/' | relative_url }}#episodes">← Back to all episodes</a>
+  </p>
+</article>
