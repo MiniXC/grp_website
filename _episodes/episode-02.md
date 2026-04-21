@@ -38,7 +38,3 @@ We dive deep into his 2000 solo album *Blauer Samt* and the delightfully pretent
 - [Torch interview with Ferris MC, 2000](https://www.youtube.com/watch?v=mOcTCefY44g)
 - [Torch interview with Swiss broadcaster SRF in 2023](https://www.youtube.com/watch?v=rZxCckbsIQ4)
 - [Torch interview on the REZA podcast in 2022](https://www.youtube.com/watch?v=qpnhUuUjihw)
-
-## Call to action
-
-Did you decode Torch’s album before we did? Let us know, subscribe wherever you listen, and leave a rating if you enjoyed the show.
